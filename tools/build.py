@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://vinhungtraitimbebong.info/"
 PHONE_SHOW, PHONE_TEL = "", ""  # left blank on purpose; fill both in to show a phone number
 EMAIL = "lienhe@vinhungtraitimbebong.info"
-DEFAULT_LANG = "vi"  # "vi" or "en": the language the site opens in (visitors can switch)
+DEFAULT_LANG = "en"  # "vi" or "en": the language the site opens in (visitors can switch)
 
 
 def T(en, vi):
@@ -149,7 +149,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 <!-- Google Analytics (GA4): replace G-XXXXXXXXXX with the real Measurement ID, then remove this comment wrapper.
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -170,7 +170,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Menu"><span></span><span></span><span></span></button>
     <nav class="primary-nav" id="primaryNav">
       {nav}
-      <button class="lang-btn" id="langBtn" type="button">{ICON['globe']}<b>English</b></button>
+      <button class="lang-btn" id="langBtn" type="button">{ICON['globe']}<b>{"Tiếng Việt" if DEFAULT_LANG == "en" else "English"}</b></button>
     </nav>
   </div>
 </header>
@@ -201,7 +201,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
     </div>
   </div>
 </footer>
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>
 """

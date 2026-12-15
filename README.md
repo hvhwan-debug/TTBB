@@ -11,7 +11,7 @@ Tên miền: https://vinhungtraitimbebong.info (GitHub Pages, file `CNAME`).
 - `docs/google-ad-grants.md` — ghi chú chuẩn bị hồ sơ Google Ad Grants
 
 ## Ghi chú
-- Mỗi trang có đủ tiếng Việt và tiếng Anh; mặc định mở tiếng Việt (`DEFAULT_LANG` trong `tools/build.py`).
+- Mỗi trang có đủ tiếng Việt và tiếng Anh; mặc định mở tiếng Anh (`DEFAULT_LANG` trong `tools/build.py`).
 - Số điện thoại đang để trống (`PHONE_SHOW`, `PHONE_TEL` trong `tools/build.py`); điền vào là hiện ở mọi trang.
 - Website không kêu gọi và không nhận đóng góp trực tuyến.
 - Mẫu liên hệ gửi qua FormSubmit.co tới `lienhe@vinhungtraitimbebong.info`.
