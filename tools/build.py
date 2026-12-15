@@ -136,6 +136,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 <title>{title_en if DEFAULT_LANG == 'en' else title_vi}</title>
 <meta name="description" content="{desc_en}">
 <link rel="canonical" href="{url}">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#1D3557">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="For Little Hearts Fund">
@@ -149,7 +150,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 <!-- Google Analytics (GA4): replace G-XXXXXXXXXX with the real Measurement ID, then remove this comment wrapper.
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -201,7 +202,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
     </div>
   </div>
 </footer>
-<script src="js/main.js?v=5"></script>
+<script src="js/main.js?v=6"></script>
 </body>
 </html>
 """
@@ -573,10 +574,6 @@ for fname, t_en, t_vi, desc, main, cta in PAGES:
     with open(os.path.join(ROOT, fname), "w", encoding="utf-8") as f:
         f.write(html)
 
-prio = {"index.html": "1.0", "minh-bach.html": "0.6", "lien-he.html": "0.6"}
-urls = "".join(
-    f"  <url>\n    <loc>{SITE}{'' if p[0] == 'index.html' else p[0]}</loc>\n    <priority>{prio.get(p[0], '0.8')}</priority>\n  </url>\n"
-    for p in PAGES if p[0] != "404.html")
-with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
-    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
+with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:  # site is kept out of search engines on purpose
+    f.write("User-agent: *\nDisallow: /\n\n# Google Ads can still check landing pages\nUser-agent: AdsBot-Google\nAllow: /\n")
 print("built", len(PAGES), "pages")
