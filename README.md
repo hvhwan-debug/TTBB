@@ -7,7 +7,7 @@ Tên miền: https://vinhungtraitimbebong.info (GitHub Pages, file `CNAME`).
 - `index.html`, `gioi-thieu.html`, `chuong-trinh.html`, `hoat-dong.html`, `kien-thuc.html`, `minh-bach.html`, `lien-he.html`, `404.html` — các trang, **được sinh ra tự động**
 - `tools/build.py` — nơi chứa toàn bộ nội dung (Việt + Anh). Sửa nội dung ở đây rồi chạy `python3 tools/build.py`
 - `css/style.css`, `js/main.js` — giao diện, menu di động, nút chuyển ngôn ngữ
-- `robots.txt` — chặn công cụ tìm kiếm lập chỉ mục (mọi trang cũng có thẻ noindex); Google Ads vẫn kiểm tra được trang đích
+- `robots.txt` — chặn công cụ tìm kiếm lập chỉ mục (mọi trang cũng có thẻ noindex); chặn cả Google Ads (AdsBot)
 - `docs/google-ad-grants.md` — ghi chú chuẩn bị hồ sơ Google Ad Grants
 
 ## Ghi chú

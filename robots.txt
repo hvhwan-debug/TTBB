@@ -1,6 +1,8 @@
 User-agent: *
 Disallow: /
 
-# Google Ads can still check landing pages
 User-agent: AdsBot-Google
-Allow: /
+Disallow: /
+
+User-agent: AdsBot-Google-Mobile
+Disallow: /

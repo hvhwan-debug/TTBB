@@ -150,7 +150,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=7">
 <!-- Google Analytics (GA4): replace G-XXXXXXXXXX with the real Measurement ID, then remove this comment wrapper.
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -202,7 +202,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
     </div>
   </div>
 </footer>
-<script src="js/main.js?v=6"></script>
+<script src="js/main.js?v=7"></script>
 </body>
 </html>
 """
@@ -575,5 +575,5 @@ for fname, t_en, t_vi, desc, main, cta in PAGES:
         f.write(html)
 
 with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:  # site is kept out of search engines on purpose
-    f.write("User-agent: *\nDisallow: /\n\n# Google Ads can still check landing pages\nUser-agent: AdsBot-Google\nAllow: /\n")
+    f.write("User-agent: *\nDisallow: /\n\nUser-agent: AdsBot-Google\nDisallow: /\n\nUser-agent: AdsBot-Google-Mobile\nDisallow: /\n")
 print("built", len(PAGES), "pages")
