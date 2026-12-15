@@ -150,7 +150,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link rel="stylesheet" href="css/style.css?v=8">
 <!-- Google Analytics (GA4): replace G-XXXXXXXXXX with the real Measurement ID, then remove this comment wrapper.
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -202,7 +202,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
     </div>
   </div>
 </footer>
-<script src="js/main.js?v=7"></script>
+<script src="js/main.js?v=8"></script>
 </body>
 </html>
 """
@@ -345,8 +345,6 @@ about = page_hero("About", "Giới thiệu", "About the Fund", "Giới thiệu v
     "A group of writers and artists decided that no child should miss heart surgery because of poverty.",
     "Một nhóm văn nghệ sĩ tin rằng không em nhỏ nào phải lỡ ca mổ tim chỉ vì nhà nghèo.",
     f"""<div class="prose">
-      {E('p', 'For Little Hearts Fund (Vietnamese: <span lang="vi">Quỹ “Vì những trái tim bé bỏng”</span>) was founded by members of the QN Provincial Association of Literature and Arts. Its establishment licence and charter were approved under <strong>Decision No. 315/UBND</strong>.',
-         'Quỹ “Vì những trái tim bé bỏng” (tên tiếng Anh: For Little Hearts Fund) do một số hội viên Hội Văn học Nghệ thuật tỉnh QN sáng lập. Quỹ được cấp Giấy phép thành lập và công nhận Điều lệ theo <strong>Quyết định số 315/UBND</strong>.')}
       {E('p', 'The Fund is a charitable, non-governmental and non-profit organisation with its own legal status, official seal and bank account.',
          'Quỹ là tổ chức từ thiện, phi chính phủ, phi lợi nhuận, có tư cách pháp nhân, con dấu và tài khoản riêng.')}
       {E('p', 'It works with agencies, organisations, individuals and humanitarian groups in Vietnam and abroad to support congenital heart surgery for disadvantaged children across QN province.',
