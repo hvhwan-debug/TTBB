@@ -150,7 +150,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=9">
 <!-- Google Analytics (GA4): replace G-XXXXXXXXXX with the real Measurement ID, then remove this comment wrapper.
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
@@ -158,10 +158,6 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
 </head>
 <body>
 <a class="skip-link" href="#main">{T('Skip to main content', 'Đến nội dung chính')}</a>
-<div class="topbar"><div class="wrap topbar-inner">
-  <span><i class="dot"></i>{T('Non-profit charitable fund · Decision No. 315/UBND', 'Quỹ từ thiện phi lợi nhuận · Quyết định số 315/UBND')}</span>
-  <span class="topbar-right">{f'<a href="tel:{PHONE_TEL}">{ICON["phone"]}{PHONE_SHOW}</a>' if PHONE_SHOW else ''}<a href="mailto:{EMAIL}">{ICON['mail']}{EMAIL}</a></span>
-</div></div>
 <header class="site-header">
   <div class="wrap header-inner">
     <a href="index.html" class="brand">
@@ -202,7 +198,7 @@ def layout(fname, title_en, title_vi, desc_en, main, cta=True):
     </div>
   </div>
 </footer>
-<script src="js/main.js?v=8"></script>
+<script src="js/main.js?v=9"></script>
 </body>
 </html>
 """
